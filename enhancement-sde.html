@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SDE Enhancement | CS499 ePortfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="header-content">
+        <h1>Computer Science ePortfolio</h1>
+        <p class="tagline">SNHU CS499 Capstone Project</p>
+        <p class="header-name">Dawson Stoll</p>
+    </div>
+</header>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="code-review.html">Code Review</a></li>
+            <li><a href="artifact.html">Original Artifact</a></li>
+            <li><a href="enhancement-sde.html" class="active">SDE Enhancement</a></li>
+            <li><a href="enhancement-algorithms.html">Algorithms & DS</a></li>
+            <li><a href="enhancement-database.html">Database</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main class="container">
+
+    <section>
+        <h2>Software Design and Engineering Enhancement</h2>
+        <p>
+            Improvements to the application's software design, architecture, code quality, and engineering practices.
+        </p>
+        <p>
+            <strong>Branch:</strong> <a href="https://github.com/Bluigiss/CS499-Capstone/tree/EnhanceOne" target="_blank">EnhanceOne</a>
+        </p>
+    </section>
+
+    <!-- Enhancement Overview -->
+    <section class="enhancement-overview">
+        <h3>Enhancement Overview</h3>
+        <p>
+            This enhancement focused on improving the Android Inventory Management Application's design, organization, and functionality by adding minimum stock thresholds, inventory searching, stock status filtering, and separating responsibilities through a repository pattern. The goal was to make it easier for users to recognize inventory that needs attention while preserving the existing inventory workflow and improving code maintainability.
+        </p>
+    </section>
+
+    <!-- Key Improvements -->
+    <section class="key-improvements">
+        <h3>Key Improvements</h3>
+        <ul>
+            <li>Added minimum stock thresholds to inventory items with visual stock status indicators (In Stock, Low Stock, Out of Stock)</li>
+            <li>Implemented case-insensitive name searching and status-based filtering for inventory discovery</li>
+            <li>Reorganized code architecture by introducing an InventoryRepository between activities and database, moving validation rules to a separate InventoryRules component</li>
+            <li>Enhanced user interface with edit actions on inventory cards, delete confirmation dialogs, and visible validation error messages</li>
+            <li>Updated database schema with ALTER TABLE migration to preserve existing records while adding the minimum_quantity field</li>
+        </ul>
+    </section>
+
+    <!-- Professional Narrative -->
+    <section class="narrative-section">
+        <h3>Professional Narrative</h3>
+        
+        <h4>1. Artifact Description</h4>
+        <p>
+            My artifact is an Android inventory management application that I originally created for CS360: Mobile Architecture and Programming in December 2025. The application allows users to create an account, log in, and manage inventory associated with that account. The original version supported adding items, viewing a user's inventory, adjusting quantities, and deleting items. It also contained an add and edit form, although the original inventory cards did not provide an edit button.
+        </p>
+        <p>
+            The application uses Kotlin for its Android activities and inventory logic, XML for its layouts and resources, and SQLite for local storage. A RecyclerView and an adapter display inventory items as cards. The project uses Gradle to build the application and includes JUnit and Android testing libraries for automated tests.
+        </p>
+
+        <h4>2. Justification for Inclusion in My ePortfolio</h4>
+        <p>
+            I selected this application because it provides a practical example of improving an existing program rather than starting over. Its account handling, inventory interface, and local database provide a foundation for demonstrating software organization, problem solving, and database management. My CS499 enhancements focus on making it easier for users to recognize inventory that needs attention while preserving the original inventory workflow.
+        </p>
+        <p>
+            One of the primary improvements was adding a minimum quantity to each inventory item. The add/edit screen now includes a field for this threshold, and inventory cards display the current quantity, minimum quantity, and stock status. An item with zero units is classified as Out of Stock, an item with more than zero units at or below its minimum is classified as Low Stock, and an item above its minimum is classified as In Stock. I also added case insensitive name searching and All Items, Low Stock, and Out of Stock filters. These features work together, while the inventory summary continues to count all items, including those hidden by the current search or filter. A separate restocking count combines low stock and out of stock items.
+        </p>
+        <p>
+            I also improved the application's organization by introducing an InventoryRepository between the inventory activities and DBHelper. The repository coordinates inventory reads and writes and checks item values before saving, while DBHelper continues to manage SQLite tables and queries. I placed stock status, validation, and filtering rules in InventoryRules so they can be used without depending on an Android screen. The activities handle user interaction, and InventoryAdapter connects item data and actions to the RecyclerView cards. This approach improves separation of responsibilities without requiring a complete architectural rewrite.
+        </p>
+        <p>
+            Additional improvements include adding an edit action to inventory cards, a delete confirmation, and visible failure messages for unsuccessful inventory changes. The enhanced form also validates minimum quantities, displays errors beside the fields, and includes visible labels. The original form already rejected blank names and invalid or negative quantities, so these changes build on existing validation rather than replacing it.
+        </p>
+        <p>
+            The database was also updated to support the new minimum quantity field. I added a minimum_quantity column and changed the version 1 to 2 database upgrade to use ALTER TABLE with a default value of zero. This replaces the original destructive upgrade approach that dropped the users and items tables. The new migration is designed to preserve existing records while adding support for the enhanced inventory functionality.
+        </p>
+
+        <h4>3. Course Outcome Alignment</h4>
+        <p>
+            The completed enhancements provide evidence for several of the computer science program's course outcomes.
+        </p>
+        <p>
+            <strong>Outcome 2: Professional Communication</strong><br>
+            The application provides some evidence of professional communication through its interface improvements and code organization. Clear field labels, inventory status text, and validation messages help communicate information to users. Comments and descriptive class names also make the code easier for another developer to understand. However, these improvements alone do not demonstrate every aspect of professional oral, written, and visual communication. My ePortfolio documentation and this narrative provide additional opportunities to demonstrate that outcome.
+        </p>
+        <p>
+            <strong>Outcome 3: Algorithmic Problem Solving</strong><br>
+            Outcome 3 is supported by the inventory rules and their associated tests. InventoryRules classifies items based on their current quantity and minimum threshold, and filters inventory using both a name search and a selected status. Separate lists maintain the full inventory and the currently visible results, allowing the summary to reflect all items regardless of the active filters.
+        </p>
+        <p>
+            These operations demonstrate practical problem solving through list processing and conditional logic. However, the implementation does not use a specialized search or sorting algorithm. The database already returned inventory items in ascending name order in the original application, but the additional planned sorting options, such as sorting by quantity or urgency, and a formal complexity analysis have not been implemented.
+        </p>
+        <p>
+            <strong>Outcome 4: Applying Computing Techniques and Tools</strong><br>
+            Outcome 4 is supported by the use of Android activities, RecyclerView, Kotlin data classes, a repository, SQLite, and automated tests to deliver a more useful inventory screen. For example, placing the stock rules in a separate InventoryRules object makes the classification and validation logic testable without running an Android interface. The InventoryRepository also provides a clearer separation between the user interface and database operations.
+        </p>
+        <p>
+            The application includes automated testing to verify the behavior of its enhancements. I successfully ran the complete unit test suite, and the build completed successfully without reported test failures. I also ran the Android instrumentation suite on an emulator, where all three tests completed successfully. These tests include repository operations, user specific inventory access, and database upgrades. Running both types of tests gave me an opportunity to verify the application's logic and test database functionality in an Android environment. Although these results provide evidence that the tested functionality works as expected, additional testing would still be beneficial, particularly for interface interactions and security.
+        </p>
+        <p>
+            <strong>Outcome 5: Security Mindset</strong><br>
+            Outcome 5 receives partial support from improvements to how inventory data is accessed. The original application associated inventory items with individual users and retrieved inventory lists using a user ID. However, its original item update and delete queries relied only on the item ID. The enhanced queries include both the item ID and user ID for reads, updates, and deletes, helping prevent users from modifying another user's inventory. Parameterized query arguments are also used, and the database migration is designed to preserve existing records.
+        </p>
+        <p>
+            An emulator test also checks that the database migration preserves a sample user and inventory item. These improvements are important, but they do not establish that the application is fully secure. Passwords are still stored as plain text, and the database schema does not enforce every validation rule. Addressing these limitations would be an important next step in improving the application's security.
+        </p>
+        <p>
+            My original enhancement plan also included database level stock queries, evaluating indexes, additional sorting methods, and stronger account security. These improvements are not all present in the current implementation. Search and stock filtering currently operate on the loaded inventory list rather than through dedicated SQLite stock queries. Outcome 1, which focuses on collaborative environments, is not directly demonstrated by the application code or the enhancements completed so far.
+        </p>
+
+        <h4>4. Reflection on the Enhancement Process</h4>
+        <p>
+            Enhancing this application helped me better understand the challenges of working with an existing software project. Instead of starting with an empty project, I had to understand how the original application was structured and determine how new functionality could be added without interfering with features that already worked. This required examining the relationships between the activities, database operations, inventory model, and user interface.
+        </p>
+        <p>
+            One of the more important lessons was realizing how a seemingly small feature can affect several parts of an application. Adding a minimum stock quantity required changes to the item model, add/edit form, database schema, database queries, and inventory display. I also had to consider how existing records would be handled when the database structure changed. The original database upgrade method dropped existing tables, which made preserving user and inventory data an important design consideration. Using ALTER TABLE with a default value provides a way to introduce the new field without intentionally removing existing tables. An emulator test also checks this behavior using a sample version 1 database.
+        </p>
+        <p>
+            Another important part of the process was improving code organization. Separating InventoryRules and InventoryRepository from the activities helped me understand why different responsibilities should be handled in different parts of an application. The rules can be tested independently of the interface, while the repository retains the existing SQLite helper instead of replacing the application's storage system. This made the application easier to understand and gave me a better appreciation for maintainability when developing software.
+        </p>
+        <p>
+            Testing was another important part of the enhancement process. Running the complete unit test suite and the Android instrumentation tests helped me verify that the implemented functionality worked as expected. The unit tests completed successfully, and all three instrumentation tests finished successfully on an Android emulator. This reinforced the importance of testing changes rather than assuming that new functionality works correctly. It also helped me understand the difference between testing individual pieces of logic and testing application functionality in an Android environment.
+        </p>
+    </section>
+
+    <!-- Source Code -->
+    <section>
+        <h3>Source Code</h3>
+        <p>
+            View the enhanced code on the EnhanceOne branch:
+        </p>
+        <p>
+            <a href="https://github.com/Bluigiss/CS499-Capstone/tree/EnhanceOne" target="_blank" class="btn-primary">
+                View on GitHub (EnhanceOne branch)
+            </a>
+        </p>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="footer-content">
+        <p>&copy; 2026 Dawson Stoll | SNHU Computer Science Capstone</p>
+        <p>
+            <a href="https://github.com/Bluigiss" target="_blank">GitHub Profile</a> • 
+            <a href="https://github.com/Bluigiss/CS499-Capstone" target="_blank">CS499 Repository</a>
+        </p>
+        <p><small>Degree Program: <strong>Bachelor of Science in Computer Science</strong></small></p>
+    </div>
+</footer>
+
+</body>
+</html>

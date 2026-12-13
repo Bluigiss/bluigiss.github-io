@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Original Artifact | CS499 ePortfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="header-content">
+        <h1>Computer Science ePortfolio</h1>
+        <p class="tagline">SNHU CS499 Capstone Project</p>
+        <p class="header-name">Dawson Stoll</p>
+    </div>
+</header>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <ul class="nav-menu">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="code-review.html">Code Review</a></li>
+            <li><a href="artifact.html" class="active">Original Artifact</a></li>
+            <li><a href="enhancement-sde.html">SDE Enhancement</a></li>
+            <li><a href="enhancement-algorithms.html">Algorithms & DS</a></li>
+            <li><a href="enhancement-database.html">Database</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main class="container">
+
+    <section>
+        <h2>Original Artifact</h2>
+        <p>
+            The original Android Inventory Management Application developed for CS360 (Mobile Architecture and Programming). 
+            This application serves as the foundation for all three enhancements in the CS499 Capstone project.
+        </p>
+        <p>
+            <strong>Branch:</strong> <a href="https://github.com/Bluigiss/CS499-Capstone/tree/OriginalArtifact" target="_blank">OriginalArtifact</a>
+        </p>
+    </section>
+
+    <!-- Application Overview -->
+    <section class="enhancement-overview">
+        <h3>Application Overview</h3>
+        <p><strong>Course:</strong> CS360 - Mobile Architecture and Programming</p>
+        <p><strong>Platform:</strong> Android | <strong>Language:</strong> Java/Kotlin | <strong>Database:</strong> SQLite</p>
+        
+        <h4>Description</h4>
+        <p>
+            The goal of this app was to create an inventory tracking application that allows users to securely log in and manage inventory items by viewing, adding, updating, and deleting stock entries while receiving alerts when quantities reach zero. To support these user needs, the app includes a login screen, an inventory grid display, and an add/edit item screen with clearly labeled inputs and action buttons, all designed using familiar Android patterns to ensure intuitive navigation and ease of use.
+        </p>
+        
+        <h4>Development Approach</h4>
+        <p>
+            The coding process followed an incremental and modular approach, starting with UI development before integrating logic and data handling, which made the app easier to test, debug, and extend for future features. Functionality was tested using the Android Emulator to validate screen navigation, UI behavior, and data updates, a process that proved critical for identifying layout mismatches and logic errors early in development.
+        </p>
+        
+        <h4>Key Design Challenges</h4>
+        <p>
+            Throughout the project, a key challenge was maintaining consistency between UI components, data models, and adapters, which was addressed by standardizing naming conventions across files. The inventory grid and RecyclerView implementation was the component where the most knowledge of Android UI design, adapter patterns, and user-centered interaction handling was successfully demonstrated.
+        </p>
+        
+        <h4>Technologies Used</h4>
+        <p>
+            The application uses Kotlin for Android activities and business logic, XML for layouts and resources, and SQLite for persistent data storage. It leverages RecyclerView with an adapter pattern for displaying inventory items, Gradle for building, and JUnit and Android instrumentation testing libraries for automated testing. This technology stack provides a solid foundation for the enhancements added in CS499.
+        </p>
+    </section>
+
+    <!-- Source Code -->
+    <section>
+        <h3>Source Code</h3>
+        <p>
+            View the original artifact on the OriginalArtifact branch:
+        </p>
+        <p>
+            <a href="https://github.com/Bluigiss/CS499-Capstone/tree/OriginalArtifact" target="_blank" class="btn-primary">
+                View on GitHub (OriginalArtifact branch)
+            </a>
+        </p>
+    </section>
+
+</main>
+
+<footer class="site-footer">
+    <div class="footer-content">
+        <p>&copy; 2026 Dawson Stoll | SNHU Computer Science Capstone</p>
+        <p>
+            <a href="https://github.com/Bluigiss" target="_blank">GitHub Profile</a> • 
+            <a href="https://github.com/Bluigiss/CS499-Capstone" target="_blank">CS499 Repository</a>
+        </p>
+        <p><small>Degree Program: <strong>Bachelor of Science in Computer Science</strong></small></p>
+    </div>
+</footer>
+
+</body>
+</html>

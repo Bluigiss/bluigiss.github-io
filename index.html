@@ -4,125 +4,139 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>CS499 - Computer Science ePortfolio</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 0;
-            background: #999999;
-            color: #333;
-        }
-
-        header {
-            background: #202b3c;
-            color: white;
-            text-align: center;
-            padding: 50px 20px;
-        }
-
-        nav {
-            background: #34445c;
-            padding: 15px;
-            text-align: center;
-        }
-
-        nav a {
-            color: white;
-            margin: 0 15px;
-            text-decoration: none;
-        }
-
-        main {
-            max-width: 900px;
-            margin: 30px auto;
-            padding: 25px;
-            background: #999999;
-            border-radius: 8px;
-        }
-
-        section {
-            margin-bottom: 30px;
-        }
-
-        a {
-            color: #245a9b;
-        }
-
-        footer {
-            text-align: center;
-            padding: 20px;
-            color: #666;
-        }
-    </style>
+    <title>CS499 Capstone ePortfolio | Dawson Stoll</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<header>
-    <h1>Computer Science ePortfolio</h1>
-    <p>CS499 Capstone</p>
-    <p>Dawson Stoll</p>
+<header class="site-header">
+    <div class="header-content">
+        <h1>Computer Science ePortfolio</h1>
+        <p class="tagline">SNHU CS499 Capstone Project</p>
+        <p class="header-name">Dawson Stoll</p>
+    </div>
 </header>
 
-<nav>
-    <a href="#about">About Me</a>
-    <a href="#projects">Projects</a>
-    <a href="#enhancements">Enhancements</a>
-    <a href="#reflection">Reflection</a>
+<nav class="navbar">
+    <div class="nav-container">
+        <ul class="nav-menu">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="code-review.html">Code Review</a></li>
+            <li><a href="artifact.html">Original Artifact</a></li>
+            <li><a href="enhancement-sde.html">SDE Enhancement</a></li>
+            <li><a href="enhancement-algorithms.html">Algorithms & DS</a></li>
+            <li><a href="enhancement-database.html">Database</a></li>
+        </ul>
+    </div>
 </nav>
 
-<main>
+<main class="container">
 
-    <section id="about">
-        <h2>About Me</h2>
-        <p>
-            Welcome to my Computer Science ePortfolio.
-            This portfolio showcases my development as a
-            computer science student, with a focus on software
-            engineering and practical application development.
-        </p>
-    </section>
-
-    <section id="projects">
-        <h2>Original Project</h2>
-        <p>
-            My primary portfolio artifact is an Android
-            inventory management application originally
-            developed for CS360.
-        </p>
-        <a href="https://github.com/Bluigiss/CS499-Capstone">
-            View Project on GitHub
-        </a>
-    </section>
-
-    <section id="enhancements">
-        <h2>Enhancement Categories</h2>
-
-        <h3>Software Design and Engineering</h3>
-        <p>Improvements to application structure, reliability,
-        testing, and maintainability.</p>
-
-        <h3>Algorithms and Data Structures</h3>
-        <p>Improvements to inventory searching, sorting,
-        filtering, and analysis.</p>
-
-        <h3>Databases</h3>
-        <p>Improvements to database structure, data integrity,
-        and security.</p>
-    </section>
-
-    <section id="reflection">
+    <!-- Professional Self-Assessment Section -->
+    <section>
         <h2>Professional Self-Assessment</h2>
+        
+        <h3>Introduction and Professional Development</h3>
         <p>
-            This section will discuss my growth throughout
-            the Computer Science program, the skills I have
-            developed, and my professional goals.
+            Throughout my time in the Computer Science program at Southern New Hampshire University, I have developed a stronger understanding of software development, problem solving, and the different technologies involved in creating applications. When I first started the program, I was primarily interested in learning how to write programs that could solve problems or improve different aspects of everyday life. As I progressed through the coursework, I gained a better understanding of the planning, design, testing, and maintenance involved in developing software. My experience in this program has strengthened my interest in pursuing a career in software development, and it has helped me recognize the importance of continuing to learn as technology evolves.
+        </p>
+        
+        <p>
+            One of the most important skills I have developed is the ability to approach problems logically and break them into smaller, manageable tasks. Throughout my coursework, I worked with several programming languages and technologies, including C++, Java, Kotlin, JavaScript, and SQL. These experiences helped me become more comfortable learning unfamiliar technologies and applying programming concepts to different types of problems. For example, in CS300, I developed a course planning application that used a binary search tree to organize and retrieve course information. This project helped me understand how data structures affect the organization and retrieval of information. I also gained experience working with algorithms and evaluating how different approaches can affect program efficiency. These skills are important to me as a future developer because writing functional code is only one part of creating effective software.
+        </p>
+        
+        <p>
+            Software engineering and database development have also been significant parts of my education. In CS465, I worked on the Travlr Getaways application, which introduced me to full stack web development, REST APIs, MongoDB, and user authentication. This experience helped me understand how the different components of an application communicate with one another and how backend services support a user facing interface. I also gained experience with database operations, including creating, retrieving, and updating stored information. In my other coursework, I worked with relational databases and SQLite, which helped me understand how data should be structured and maintained. These experiences have given me a foundation for developing applications that are organized, maintainable, and capable of handling information reliably.
+        </p>
+        
+        <p>
+            Another important area of my development has been understanding security and the responsibility developers have when handling user information. Through my coursework, I gained experience with authentication, user specific data, input validation, and the importance of protecting information stored within an application. My work with the Travlr application introduced me to authentication using Passport and JSON Web Tokens, while my Android inventory application required me to consider how individual accounts should access their own inventory information. I have learned that security should be considered throughout the development process rather than treated as something to add after an application is finished. I want to continue developing a security focused mindset as I gain more experience in the industry.
+        </p>
+        
+        <p>
+            Collaboration and communication are also important skills for a software developer. Although much of my coursework involved individual projects, I have learned the importance of communicating requirements, documenting decisions, managing changes, and responding to feedback. For example, while working on the Travlr project, I received feedback on my Software Design Document that identified areas where the API documentation and operation sequences needed additional detail. Addressing that feedback required me to reconsider how I explained the application's functionality and how different components interacted. I have also used Git and GitHub throughout my capstone work to manage project changes and maintain separate versions of my enhancements. These experiences have helped me understand the importance of clear communication and organized development practices when working with other developers and stakeholders.
+        </p>
+        
+        <h3>Professional Goals and Values</h3>
+        <p>
+            My primary career goal is to pursue a position in software development where I can apply my programming and problem solving skills to create useful applications. I am particularly interested in developing software that serves a practical purpose and improves how people accomplish everyday tasks. Throughout this program, I have learned that becoming a successful developer requires more than knowing how to write code. It also requires the ability to research unfamiliar concepts, evaluate different solutions, understand user needs, and adapt to changing technologies. The increasing use of artificial intelligence in software development has reinforced the importance of these skills. While AI tools can assist with programming tasks, developers still need to understand the code they produce, recognize potential problems, and determine whether a solution is appropriate. I value accuracy, reliability, continuous learning, and creating software that provides practical value. I believe these principles will continue to guide my development as I transition from being a computer science student into the professional field.
+        </p>
+        
+        <h3>ePortfolio Artifact Overview</h3>
+        <p>
+            The artifacts included in this ePortfolio are centered around my Android Inventory Management Application, which I originally developed in CS360. I chose this application because it provided a functional foundation that I could improve in several different areas of computer science. Rather than selecting three unrelated projects, I wanted to demonstrate how different computer science concepts can work together within one application. The original application included account creation, login functionality, and inventory management features that allowed users to add, update, and remove inventory items. For my capstone, I used this application as the foundation for three separate enhancements.
+        </p>
+        
+        <p>
+            The first enhancement focuses on Software Design and Engineering. I improved the application's inventory management functionality by introducing minimum stock thresholds, inventory status categories, and additional ways to manage and review inventory. I also worked on improving the organization of the application, separating responsibilities, implementing validation, and testing the updated functionality. This enhancement demonstrates my ability to evaluate an existing application, identify areas for improvement, and implement changes while maintaining its original purpose.
+        </p>
+        
+        <p>
+            The second enhancement focuses on Algorithms and Data Structures. For this category, I expanded the application's ability to process and organize inventory information through operations such as searching, filtering, and prioritizing inventory items. I also evaluated the behavior of these operations and used testing to verify that they produced the expected results. This enhancement demonstrates how selecting appropriate data structures and algorithms can improve the functionality and efficiency of an application.
+        </p>
+        
+        <p>
+            The third enhancement focuses on Databases. This enhancement builds upon the application's existing SQLite database by improving how inventory information is stored, retrieved, and maintained. One important part of this work involved introducing minimum quantity information into the database while maintaining compatibility with existing records through database migrations. I also examined database query performance and the use of indexes to improve how inventory information is retrieved. This work demonstrates the importance of database structure, data integrity, and performance when developing applications that manage larger amounts of information.
+        </p>
+        
+        <p>
+            Together, these artifacts demonstrate several areas of my development as a computer science student. The Software Design and Engineering enhancement focuses on application structure and functionality, the Algorithms and Data Structures enhancement focuses on processing and organizing information, and the Database enhancement focuses on storing and retrieving that information reliably. Although each enhancement addresses a different area of computer science, they all contribute to improving the same application. I believe this provides a more complete demonstration of my abilities because it shows how different technical concepts work together to support a practical software solution.
+        </p>
+        
+        <p>
+            Overall, completing this program and developing my ePortfolio have helped me become more confident in my ability to approach software development projects. I recognize that I still have much to learn, particularly as technologies and industry expectations continue to change. However, I now have a stronger foundation in programming, problem solving, software engineering, algorithms, databases, and security. I intend to continue building upon these skills throughout my career and use what I have learned to develop reliable and useful software.
+        </p>
+    </section>
+
+    <!-- Capstone Project Overview -->
+    <section>
+        <h2>CS499 Capstone Project</h2>
+        <p>
+            For my SNHU Computer Science Capstone, I enhanced the original Android Inventory Management Application 
+            (developed for CS360) in three distinct areas: Software Design & Engineering, Algorithms & Data Structures, 
+            and Database Optimization.
+        </p>
+        
+        <h3>Project Enhancements</h3>
+        <div class="enhancement-cards">
+            <div class="enhancement-card">
+                <h4>Software Design & Engineering</h4>
+                <p>Improved inventory management by adding minimum stock thresholds, implementing search and filter functionality, and reorganizing code into a repository pattern with separate validation rules.</p>
+                <a href="enhancement-sde.html" class="btn-link">View Details →</a>
+            </div>
+            <div class="enhancement-card">
+                <h4>Algorithms & Data Structures</h4>
+                <p>Enhanced sorting functionality through three selectable methods including an urgency-based approach that prioritizes inventory by stock status and shortage amount.</p>
+                <a href="enhancement-algorithms.html" class="btn-link">View Details →</a>
+            </div>
+            <div class="enhancement-card">
+                <h4>Database Optimization</h4>
+                <p>Improved SQLite database design through versioned migrations, user-scoped access controls, password hashing, and performance benchmarking of indexing strategies.</p>
+                <a href="enhancement-database.html" class="btn-link">View Details →</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Navigation to Other Pages -->
+    <section>
+        <h3>Get Started</h3>
+        <p>
+            Start by reviewing the <a href="artifact.html">original artifact</a>, watch the <a href="code-review.html">code review</a>, 
+            then explore each enhancement in detail.
         </p>
     </section>
 
 </main>
 
-<footer>
-    <p>CS499 Computer Science Capstone ePortfolio</p>
+<footer class="site-footer">
+    <div class="footer-content">
+        <p>&copy; 2026 Dawson Stoll | SNHU Computer Science Capstone</p>
+        <p>
+            <a href="https://github.com/Bluigiss" target="_blank">GitHub Profile</a> • 
+            <a href="https://github.com/Bluigiss/CS499-Capstone" target="_blank">CS499 Repository</a>
+        </p>
+        <p><small>Degree Program: <strong>Bachelor of Science in Computer Science</strong></small></p>
+    </div>
 </footer>
 
 </body>
